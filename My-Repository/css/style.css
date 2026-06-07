@@ -120,6 +120,20 @@ section {
   box-shadow: 0 0 40px rgba(59, 130, 246, 0.5);
 }
 
+/* ==== Tarjeta Sobre mí - Tamaño === */
+
+#sobremi .col-md-6 .card {
+  min-height: 320px;
+  justify-content: center;
+  display: flex;
+}
+
+#sobremi .col-md-6 .card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
 /* --- Cards (Glassmorphism & Premium Feel) --- */
 .card {
   background-color: var(--bg-surface);
@@ -453,4 +467,13 @@ footer {
   background-color: var(--bg-darker);
   border-top: 1px solid var(--border-color);
   padding: 30px 0;
+}
+
+/* ==========================================================================
+   Responsive - Móvil
+   ========================================================================== */
+@media (max-width: 767.98px) {
+  .col-md-6.mb-4.animate-fade-up.delay-200 {
+    margin-top: 1.5rem;
+  }
 }
